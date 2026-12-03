@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<title>Tsegereda Ghebreselassea – Kitchen CV</title>
+<style>
+  @page { size: A4; margin: 0; }
+  :root {
+    --crust: #6b3e1f;
+    --wheat: #c98a3a;
+    --ink: #2a2420;
+    --muted: #6a6058;
+    --line: #e4d9cc;
+    --side: #faf5ee;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { background: #fff; }
+  body {
+    font-family: "Liberation Sans", Arial, sans-serif;
+    color: var(--ink);
+    font-size: 9.6pt;
+    line-height: 1.42;
+    -webkit-print-color-adjust: exact; print-color-adjust: exact;
+  }
+  .page { width: 210mm; height: 297mm; display: flex; flex-direction: column; overflow: hidden; }
+
+  header { background: var(--crust); color: #fff; padding: 10mm 13mm 8mm; position: relative; }
+  header::after {
+    content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 2mm;
+    background: repeating-linear-gradient(90deg, var(--wheat) 0 14mm, #e9c27f 14mm 28mm);
+  }
+  h1 { font-family: "Liberation Serif", Georgia, serif; font-size: 25pt; font-weight: 700; letter-spacing: .6px; line-height: 1.1; }
+  .title { font-size: 12pt; font-weight: 700; color: #f3d9a8; margin-top: 2mm; letter-spacing: .3px; }
+  .contact { display: flex; flex-wrap: wrap; gap: 1.2mm 6mm; margin-top: 3.5mm; font-size: 9pt; color: #f5ebe0; }
+  .contact b { color: #fff; margin-right: 1mm; }
+
+  .body { display: flex; flex: 1; min-height: 0; }
+  main { flex: 1; padding: 7mm 8mm 6mm 13mm; }
+  aside { width: 68mm; background: var(--side); padding: 7mm 10mm 6mm 7mm; border-left: 1px solid var(--line); }
+
+  h2 {
+    font-size: 10.5pt; font-weight: 700; color: var(--crust);
+    text-transform: uppercase; letter-spacing: 1.3px;
+    border-bottom: 1.5px solid var(--crust); padding-bottom: 1.2mm; margin: 4.2mm 0 2.4mm;
+  }
+  main > h2:first-child, aside > h2:first-child { margin-top: 0; }
+  .summary strong { color: var(--crust); }
+
+  .avail {
+    display: flex; gap: 3mm; align-items: center;
+    background: #fdf3e2; border: 1px solid #edd3a6; border-left: 4px solid var(--wheat);
+    border-radius: 2mm; padding: 2.6mm 3.5mm; margin-top: 3.5mm;
+  }
+  .avail svg { flex: none; width: 8mm; height: 8mm; }
+  .avail div { font-size: 9.2pt; }
+  .avail b { color: var(--crust); }
+
+  .job { margin-bottom: 3.4mm; }
+  .job-head { display: flex; justify-content: space-between; align-items: baseline; gap: 3mm; }
+  .role { font-weight: 700; font-size: 10.3pt; }
+  .dates { font-size: 8.6pt; font-weight: 700; color: var(--wheat); white-space: nowrap; }
+  .org { font-weight: 700; color: var(--crust); font-size: 9.3pt; margin-bottom: 1mm; }
+  ul { list-style: none; }
+  .job li { position: relative; padding-left: 4mm; margin-bottom: .8mm; }
+  .job li::before {
+    content: ""; position: absolute; left: .6mm; top: 1.9mm; width: 1.5mm; height: 1.5mm;
+    background: var(--wheat); border-radius: 50%;
+  }
+
+  .skill-group { margin-bottom: 2.6mm; }
+  .skill-group h3 { font-size: 8.6pt; font-weight: 700; text-transform: uppercase; letter-spacing: .6px; color: var(--wheat); margin-bottom: 1.2mm; }
+  .tags { display: flex; flex-wrap: wrap; gap: 1.2mm; }
+  .tags span { background: #fff; border: 1px solid #dfcdb6; border-radius: 10mm; padding: .5mm 2.3mm; font-size: 8.3pt; line-height: 1.45; }
+  .quals li { padding: .9mm 0; border-bottom: 1px dashed #dfcdb6; font-size: 8.9pt; }
+  .quals li:last-child { border-bottom: 0; }
+  .quals small { display: block; color: var(--muted); font-size: 8.1pt; }
+  .qualities li { padding-left: 4mm; position: relative; margin-bottom: 1mm; font-size: 9pt; }
+  .qualities li::before { content: "✓"; position: absolute; left: 0; color: var(--wheat); font-weight: 700; }
+</style>
+</head>
+<body>
+<div class="page">
+  <header>
+    <h1>TSEGEREDA GHEBRESELASSEA</h1>
+    <div class="title">Kitchen Team Member &nbsp;|&nbsp; Reliable, Hard-Working Team Player</div>
+    <div class="contact">
+      <span><b>Tel</b>07984 164258</span>
+      <span><b>Email</b>tsegb@yahoo.com</span>
+      <span><b>Location</b>Fulham, London SW6</span>
+      <span><b>LinkedIn</b>linkedin.com/in/tsegereda-ghebreselassea</span>
+    </div>
+  </header>
+
+  <div class="body">
+    <main>
+      <h2>Personal Profile</h2>
+      <p class="summary">
+        Friendly, hard-working and reliable team player with a <strong>real passion for fresh, quality food</strong>.
+        Brings four years of nutrition and healthy-eating experience, customer service and till skills, and
+        experience of working at pace in a busy, team-based school setting. Organised, clean and careful about
+        following procedures, and always ready to help colleagues. Keen to learn every recipe and product inside
+        out and to help deliver beautifully presented bread, cakes and fresh food to a high standard.
+      </p>
+      <div class="avail">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <circle cx="12" cy="12" r="10" fill="#c98a3a"/>
+          <path d="M12 6.5V12l3.5 2.2" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        <div><b>Available full time and for early starts (from 5:30am).</b> Lives locally in SW6, a short journey
+          from Fulham Broadway.</div>
+      </div>
+
+      <h2>Experience</h2>
+      <div class="job">
+        <div class="job-head"><span class="role">Independent Distributor</span><span class="dates">Dec 2020 – Jan 2025</span></div>
+        <div class="org">Herbalife (Online Business)</div>
+        <ul>
+          <li>Advised customers on nutrition products and healthy eating, building detailed product knowledge to answer questions with confidence.</li>
+          <li>Built lasting customer relationships through friendly, regular contact, raising customer satisfaction by <strong>20%+</strong>.</li>
+          <li>Self-motivated and organised: managed my own time, orders and records to keep customers happy.</li>
+        </ul>
+      </div>
+
+      <div class="job">
+        <div class="job-head"><span class="role">Teaching Assistant</span><span class="dates">Feb 2018 – Apr 2019</span></div>
+        <div class="org">Cambridge School</div>
+        <ul>
+          <li>Worked as part of a close team, supporting teachers to keep busy classrooms running smoothly every day.</li>
+          <li>Prepared materials ahead of time and kept work areas clean, tidy and well organised.</li>
+          <li>Followed school routines and procedures carefully, and adapted quickly when plans changed.</li>
+          <li>Built warm, positive relationships with pupils, parents and colleagues.</li>
+        </ul>
+      </div>
+
+      <div class="job">
+        <div class="job-head"><span class="role">Customer Service Assistant</span><span class="dates">Jan 2000 – Jan 2002</span></div>
+        <div class="org">Oxfam Charity Shop</div>
+        <ul>
+          <li>Served a busy, diverse community with a smile, and handled cash and the till accurately.</li>
+          <li>Sorted, organised and arranged stock into attractive displays, keeping the shop clean and welcoming.</li>
+        </ul>
+      </div>
+    </main>
+
+    <aside>
+      <h2>Key Skills</h2>
+      <div class="skill-group">
+        <h3>In the Kitchen</h3>
+        <div class="tags"><span>Working at pace</span><span>Clean &amp; organised</span><span>Following procedures</span><span>Attention to detail</span><span>Presentation &amp; displays</span></div>
+      </div>
+      <div class="skill-group">
+        <h3>Food Knowledge</h3>
+        <div class="tags"><span>Nutrition &amp; healthy eating</span><span>Quality ingredients</span><span>Product knowledge</span></div>
+      </div>
+      <div class="skill-group">
+        <h3>People</h3>
+        <div class="tags"><span>Teamwork</span><span>Customer service</span><span>Till &amp; cash handling</span><span>Multilingual</span></div>
+      </div>
+
+      <h2>What I'll Bring</h2>
+      <ul class="qualities">
+        <li>Always on time and dependable</li>
+        <li>Positive attitude, with a smile</li>
+        <li>Happy to help teammates</li>
+        <li>Adaptable when plans change</li>
+        <li>Takes initiative to learn more</li>
+      </ul>
+
+      <h2>Qualifications</h2>
+      <ul class="quals">
+        <li>NCFE CACHE Level 3 Diploma in Specialist Support for Teaching and Learning in Schools<small>2018</small></li>
+        <li>Certificate of Achievement – Understanding Autism and ADHD<small>Psycare Professionals UK · July 2026</small></li>
+        <li>Level 1 Award in Dyslexia Awareness<small>Gateway Qualifications · 2019</small></li>
+        <li>ITQ Level 1 for IT Users</li>
+        <li>BTEC Level 1 Award in Photography</li>
+        <li>Receipts Training · Claims Training</li>
+      </ul>
+    </aside>
+  </div>
+</div>
+</body>
+</html>
